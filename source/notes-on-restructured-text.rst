@@ -82,6 +82,47 @@ Qué en ReST sería:
 
        Los Increibles
 
+Sustituciones en ReST
+--------------------------------------------------------------------------
+
+Las **sustituciones** consisten en fragmentos de texto y/o marcado a los
+que se hace referencia en el contenido mediante la sintaxis ``|nombre|``.
+Se definen de forma similar a las notas al pie, utilizando bloques de
+marcado explícito, como en el siguiente ejemplo:
+
+.. code:: ReST
+
+   .. |nombre| replace:: *texto* de sustitución
+
+O bien:
+
+.. code:: ReST
+
+   .. |caution| image:: warning.png
+                :alt: ¡Advertencia!
+
+Más información en la sección sobre `sustituciones en reStructuredText`_.
+
+
+Para poder utilizar determinadas sustituciones en todos sus documentos,
+puede incluirlas en ``rst_prolog`` o ``rst_epilog``, o bien guardarlas en
+un archivo independiente e incorporarlo en todos los documentos donde
+desee emplearlas mediante la directiva ``include``. Asegúrese de que el
+archivo incluido tenga una extensión distinta a la de los demás archivos
+pare evitar que Sphinx lo interprete como un documento independiente.
+
+Sphinx incluye algunas sustituciones predeterminadas:
+
+- ``|release|``: Número o código de versión completo.
+
+- ``|version|``: Número de versión abreviado en valor mayor y valor menor,
+  por ejemplo ``2.5``.
+
+- ``|today|``: Fecha, puede referirse a la fecha en la que se lee el
+  documento, o la fecha de generación de la documentación final.
+
+- ``|translation progress|``: Progreso en la traducción. Valores generados
+  automáticamente por las herramientas de traducción.
 
 
 Matemáticas en reStructuredText con LaTeX
@@ -124,7 +165,6 @@ Fuentes:
 .. [1] NO confunfir con el acrónimo REST: *Representational State
    Transfer*, con el que no tiene nada que ver.
 
-.. _DocUtils: https://www.docutils.org/
 
 
 Parsear texto reST para obtener un documento
@@ -142,4 +182,6 @@ objeto de tipo ``document``.
     con los de los elementos/etiquetas a los que se refieren.
     
 
+.. _sustituciones en reStructuredText: https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#substitution-definitions
+.. _DocUtils: https://www.docutils.org/
 

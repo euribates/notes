@@ -371,3 +371,15 @@ Aquí hay un ejemplo de un *script* de Python que utiliza el paquete
 
 
 .. _ckanapi: https://github.com/ckan/ckanapi
+
+
+ckanext-dcat
+--------------------------------------------------------------------------
+
+**Ckanext-dcat** es una extensión de CKAN que permite a los publicadores
+de datos exponer y consumir metadatos como documentos RDF serializados
+mediante DCAT, así como a través de otros formatos de metadatos, tales
+como Croissant ML o Schema.org.
+
+Esta extensión es compatible actualmente con CKAN 2.10 y CKAN 2.11.
+

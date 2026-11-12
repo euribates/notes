@@ -46,6 +46,7 @@ tags_create_badges = True
 
 html_theme = 'sphinx_nefertiti'
 html_static_path = ['_static']
+html_use_index = True
 show_related = True
 
 # -- ToDo options ------------------------------------------------------------

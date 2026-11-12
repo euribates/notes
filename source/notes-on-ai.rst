@@ -4,7 +4,7 @@ Inteligencia Artificial (AI)
 .. tags: ia, machine-learning, law, science, ia
 
 .. contents:: Relación de contenidos
-    :depth: 3
+    :depth: 2
 
 
 Reglamento europeo de Inteligencia Artificial

@@ -917,3 +917,42 @@ para recordar las reglas usadas en la determinación del ámbito.
 Las letras del acrónimo significan *Local*, *Enclosing*, *Global* y
 *Built-in*. De esta manera, se recuerdan tanto los diferentes *scopes*
 como el orden que se sigue para realizar la búsqueda.
+
+Cómo saber si estamos dentro de un entorno virtual o no
+--------------------------------------------------------------------------
+
+Cuando se activa un entorno virtual de Python, se suele definir la
+variable de entorno ``VIRTUAL_ENV`` con la ruta donde reside el entorno.
+Si la variable no está definida, podemos asumir que estamos en el
+interprete del sistema.
+
+.. code:: python
+    import os
+
+    if 'VIRTUAL_ENV' in os.environ:
+        print("Inside venv")
+    else:
+        print("Not in venv")
+
+Si quisiéramos comprobarlo desde un *script* de *shell*:
+
+.. code:: shell
+
+   if [ ! -v VIRTUAL_ENV ]; then
+       echo "Activando entorno virtual"
+       source .venv/bin/activate
+   else
+       echo "Ya activado entorno virtual: ${VIRTUAL_ENV}"
+   fi
+    
+.. note:: El ``-v`` es verdadero si la variable esta definida y tiene un
+   valor, falso en caso contrario. Lo negamos con ``!``. Lo he puesto de
+   esta forma porque la mayoría de las veces lo que quiero es activar el
+   entorno virtual si **no** estuviera activo.
+
+.. warning:: No es un método universal al 100%, puede haber entornos
+   virtuales complicados en los que esto no funcione. También puede dar
+   problemas si hay varios entornos virtuales. Digamos que funcionará en
+   la mayoría de los casos,pero conviene comprobarlo.
+
+Fuente: https://www.geeksforgeeks.org/python/determining-if-python-is-running-in-a-virtualenv/

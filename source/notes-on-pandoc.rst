@@ -1,7 +1,7 @@
 Pandoc
 ========================================================================
 
-.. tags:: python,documentación,pandoc
+.. tags:: python, documentation, pandoc
 
 
 Qué es PanDoc

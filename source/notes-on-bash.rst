@@ -275,3 +275,24 @@ Usaríamos:
 Fuente: `bash - What is a unix command for deleting the first N
 characters of a line? - Stack
 Overflow <https://stackoverflow.com/questions/971879/what-is-a-unix-command-for-deleting-the-first-n-characters-of-a-line>`__
+
+Cuál es la diferencia entre ``[ ]`` y ``[[ ]]`` en la sentencia ``if``
+--------------------------------------------------------------------------
+
+Los corchetes simples ``[]`` corresponden a pruebas de condición
+compatibles con el estándar :term:`POSIX`.
+
+Los corchetes dobles ``[[]]`` constituyen una extensión de los ``[]``
+estándar y son compatibles con ``bash`` y otros intérpretes de comandos
+(como ``zsh`` o ``ksh``). Estos admiten operaciones adicionales (además
+de las estándar de :term:`POSIX`); por ejemplo, el uso de ``||`` en
+lugar de ``-o``, o la comparación mediante expresiones regulares con
+``=~``. Puede consultarse una lista más detallada de las diferencias en
+la sección del manual de ``bash`` dedicada a las estructuras
+condicionales.
+
+La recomendación es usar corchetes simples, ``[]`` siempre que desee
+máxima portabilidad entre diferentes intérpretes de comandos, y usar
+corchetes dobles, ``[[]]`` si necesita utilizar expresiones
+condicionales que no son compatibles con ``[]`` y/o no se necesita que
+el *script* sea portable.

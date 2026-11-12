@@ -1,7 +1,7 @@
 Sphinx
 ========================================================================
 
-.. tags:: python,documentación
+.. tags:: python, documentation
 
 .. contents:: Tabla de contenidos
    :depth: 2
@@ -38,7 +38,7 @@ son:
 Sphinx por defecto utiliza el formato `reStructuredText`_ (normalmente
 abreviado como ReST), pero puede también trabajar con `MyST markdown`_
 que es un superconjunto de Markdown, usando una extensión
-(ver :ref:`Cómo usar MarkDown en Sphinx`).
+(ver :ref:`use_markdown_in_sphinx`).
 
 Empezar un proyecto con Sphinx
 ------------------------------------------------------------------------
@@ -397,6 +397,7 @@ necesitemos, solo hay que usar el rol ``term``:
     grandes alas y su aliento de fuego. Cuando se enfurece de verdad, la
     llama de la punta de su cola se vuelve de color azul claro.
 
+.. _use_markdown_in_sphinx:
 
 Cómo usar MarkDown en Sphinx
 ------------------------------------------------------------------------

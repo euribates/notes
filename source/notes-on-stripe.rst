@@ -1265,12 +1265,16 @@ March 31, April 30, and so on.
 Specifying the billing cycle anchor when creating new subscriptions
 ------------------------------------------------------------------------
 
-When creating new subscriptions, you can set the billing cycle anchor to
-whatever value you want. The anchor is a
-`POSIX <https://en.wikipedia.org/wiki/Unix_time>`__ timestamp, that is,
-the number of seconds that have elapsed since 00:00:00 Thursday, 1
-January 1970, UTC. In the next example, ``1562228482`` stand for 4 July
-2019:
+A la hora de crear las subscripciones, se puede definir el origen de los
+periodos de subscripción en el momento que se desee, especificándolo según
+el estándar :term:`POSIX` `Epoch time`_, esto es, el número de segundos
+transcurridos desde el 1 de enero de 1970, a las cero horas, cero
+minutos, cero segundos.
+
+_ Epoch time: https://en.wikipedia.org/wiki/Unix_time
+
+En el siguiente ejemplo, el número :math:`1562228482` indica el 4 de
+julio de 2019:
 
 .. code:: python
 

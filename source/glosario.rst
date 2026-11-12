@@ -64,6 +64,20 @@ Glosario de términos
         ser enviados en las URLs (*URL-safe*) y se suelen utilizar en
         escenarios de ``SSO`` (*Single Sign-On*).
         
+    POSIX
+
+        **POSIX** (acrónimo de *Portable Operating System Interface*, y la
+        ``X`` viene de UNIX como seña de identidad de la API) es una norma
+        escrita por la IEEE, que define una interfaz estándar del sistema
+        operativo y el entorno, incluyendo un intérprete de comandos (o
+        "shell") y programas de utilidades comunes para apoyar la
+        portabilidad de las aplicaciones a nivel de código fuente. Fue
+        lanzado inicialmente en 1988.
+
+        El término fue sugerido por Richard Stallman en la década de
+        1980, en respuesta a la demanda del IEEE, que buscaba un nombre
+        fácil de recordar.
+
     Metadatos
 
         Los metadatos (del griego *μετα*, meta, "después de, más allá de" y 

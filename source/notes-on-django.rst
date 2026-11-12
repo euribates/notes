@@ -2461,6 +2461,42 @@ Para añadir una comprobación a un modelo, el enfoque es esencialmente el
 mismo, siendo la única diferencia que la comprobación es un método de
 clase, no un método de instancia.
 
+Módulos (*apps*) de terceras partes interesantes
+--------------------------------------------------------------------------
+
+``django-upgrade-report``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Te dice cuáles de tus dependencias impiden una actualización de Django, y
+en qué orden debes actualizarlas.
+
+Antes de actualizar Django, necesitas saber si los paquetes de
+los que depende tu proyecto están preparados para la nueva versión, cuáles
+puedes actualizar hoy mismo y cuáles deben actualizarse junto con Django.
+Averiguar esto manualmente implica revisar el registro de cambios
+(*changelog*) de cada uno.
+
+``django-upgrade-report`` analiza tu archivo de bloqueo (*lockfile*),
+consulta en PyPI la información declarada por cada paquete relacionado con
+Django y te ofrece un plan de actualización: primero los elementos que
+bloquean el proceso, seguidos de los pasos seguros más sencillos para cada
+paquete, todo ello en el orden correcto.
+
+Se puede probar sin instalar nada con:
+
+.. code:: shell
+
+   uvx django-upgrade-report
+
+
+``redis-search-django``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Proporciona indexado automático y capacidad de búsqueda para modelos de
+datos de Django usando *RediSearch* (que solía ser también un paquete
+aparte de redis, pero desde la versión 8.x  de Redis  está incluida de
+serie).
+
 
 .. _Adam Johnson: https://adamj.eu/
 .. _atributos de datos: https://developer.mozilla.org/en-US/docs/Learn/HTML/Howto/Use_data_attributes
