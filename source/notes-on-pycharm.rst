@@ -1,7 +1,7 @@
 PyCharm
 ========================================================================
 
-.. tags:: docker,docker-compose,python,ide
+.. tags:: docker, docker-compose, python, ide
 
 
 How to do Remote Debugging with PyCharm

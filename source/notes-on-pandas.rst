@@ -1,7 +1,7 @@
 Pandas
 ========================================================================
 
-.. tags:: python,pandas,math
+.. tags:: python, pandas, maths
 
 .. contents:: Relación de contenidos
     :depth: 3

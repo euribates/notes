@@ -1,7 +1,8 @@
 Prometheus
 ========================================================================
 
-.. tags:: scale,web,logs,foss
+.. tags:: scale, web, logs, foss, dataviz
+
 
 
 Notas sobre :index:`Prometheus`

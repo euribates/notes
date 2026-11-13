@@ -1,7 +1,7 @@
 Tableau
 ========================================================================
 
-.. tags:: visualización
+.. tags:: dataviz, statistics, maths
 
 
 Sobre Tableau

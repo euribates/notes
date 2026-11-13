@@ -5,30 +5,23 @@ git
 Cómo aprender Git. Recursos e información adicional
 ---------------------------------------------------
 
--  `Learn Git branching <https://learngitbranching.js.org/>`__
+- `Five useful tips for a better commit message`_
 
--  `Julia Evans: Oh shit,
-git! <https://wizardzines.com/zines/oh-shit-git/>`__
+- `Git tutorial`_: Este tutorial incluye una breve referencia de todos los
+  comandos disponibles en git. Resulta conveniente tenerlo a mano para
+  revisar de forma rápida la forma de uso y opciones de cada orden.
 
--  `CISCO: Introduction to Version Control – Git and
-GitHub <https://learningnetwork.cisco.com/s/article/introduction-to-version-control-git-and-github>`__
+- `Introduction to Version Control – Git and GitHub`_
 
--  `OH my git! An open source game about learning
-Git! <https://ohmygit.org/>`__
+- `Julia Evans: Oh shit, git!`_
 
--  `Pro Git <https://git-scm.com/book/en/v2>`__: This book (available
-online and in print) covers all the fundamentals of how Git works and
-how to use it. Refer to it if you want to learn more about the
-subjects that we cover throughout the course.
+- `Learn Git branching`_
 
--  `Git tutorial <https://git-scm.com/docs/gittutorial>`__: This
-tutorial includes a very brief reference of all Git commands
-available. You can use it to quickly review the commands that you
-need to use.
+- `OH my git! An open source game about learning Git`_
 
--  `Five useful tips for a better commit
-message <https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message>`__:
-5 Useful Tips For A Better Commit Message.
+- `Pro Git`_: Este libro, disponible en papel y en la web, cubre todos los
+  aspectos fundamentales de como funciona git y de como usarlo.
+
 
 Cómo actualizar una rama, tanto en local como en remoto
 -------------------------------------------------------
@@ -822,3 +815,16 @@ commit específico:
 .. code:: shell
 
 git reset --hard <hash>
+
+
+
+
+
+
+.. _Five useful tips for a better commit message: https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message
+.. _Git tutorial: https://git-scm.com/docs/gittutorial
+.. _Introduction to Version Control – Git and GitHub: https://learningnetwork.cisco.com/s/article/introduction-to-version-control-git-and-github
+.. _Learn Git branching: https://learngitbranching.js.org/
+.. _OH my git! An open source game about learning Git: https://ohmygit.org/
+.. _Pro Git: https://git-scm.com/book/en/v2
+.. _`Julia Evans: Oh shit, git!`: https://wizardzines.com/zines/oh-shit-git/

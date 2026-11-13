@@ -1,7 +1,7 @@
 WAF (*Web Application Firewall*)
 ========================================================================
 
-.. tags:: linux, os, windows, seguridad
+.. tags:: linux, os, windows, seguridad, docker
    
 .. contents:: Relación de contenidos
     :depth: 2

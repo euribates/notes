@@ -1,7 +1,7 @@
 gmail
 ========================================================================
 
-.. tags:: Google,email
+.. tags:: google, email
 
 
 Notes on Gmail

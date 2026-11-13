@@ -1,8 +1,10 @@
 Samba
 ========================================================================
 
-.. tags:: samba,linux,windows,devops
+.. tags:: samba, linux, windows, devops, server
 
+.. contents:: Relación de contenidos
+    :depth: 2
 
 Sobre Samba
 ------------------------------------------------------------------------

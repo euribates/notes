@@ -1,7 +1,7 @@
 google-flexible-environment
 ========================================================================
 
-.. tags:: Google,cloud
+.. tags:: google,cloud
 
 
 Sobre Google Flex Environemnt

@@ -1,13 +1,14 @@
 Superset
 ========================================================================
 
-.. tags:: opendata,foss
+.. tags:: opendata, foss, dataviz, statistics, maths
 
-:index:`Superset`` is a modern data exploration and data visualizatioon
-platform.  Superset can replace or augment proprietary business
-intelligence tools for many teams. Superset integrates well with a variety
-of data sources.
+:index:`Superset`` es una plataforma de exploración y visualización de
+datos. Es software libre con licencia Apache 2.0 y es mantenido por la
+fundacioón Apache.
 
+.. contents:: Relación de contenidos
+    :depth: 2
 
 Ventajas de Superset
 ------------------------------------------------------------------------

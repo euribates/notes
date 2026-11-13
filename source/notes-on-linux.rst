@@ -1,7 +1,7 @@
 Linux
 ========================================================================
 
-.. tags:: Linux,systemd,ram
+.. tags:: linux, systemd, ram
 
 
 Cómo saber cuanta memoria hay en el equipo y de qué tipo

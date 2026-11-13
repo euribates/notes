@@ -1,7 +1,7 @@
 CKAN
 ========================================================================
 
-.. tags:: opendata,foss,python
+.. tags:: opendata, foss, python
 
 .. contents:: Relación de contenidos
     :depth: 3
