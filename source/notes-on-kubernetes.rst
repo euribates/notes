@@ -1,7 +1,7 @@
 Kubernetes
 ========================================================================
 
-tags: docker, kubernetes, devops, foss, server
+tags: docker, kubernetes, devops, foss, server, go
 
 .. contents:: Relación de contenidos
     :depth: 3
@@ -322,4 +322,8 @@ El flujo de trabajo principal de Consul consta de las siguientes etapas:
 
 Fuentes:
 
+- https://github.com/iesgn/curso_kubernetes_cep
+  
 - https://www.youtube.com/watch?v=mxeMdl0KvBI&t=914s
+
+- https://subscription.packtpub.com/video/cloud-and-networking/9781836207832/p2/video2_2/lets-install-docker-and-play-with-some-containers

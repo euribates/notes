@@ -1,7 +1,14 @@
 Ansible
-=======
+========================================================================
 
-¿Qué es :index:`Ansible`?
+.. tags:: devops
+
+.. index:: single: Ansible
+
+.. contents:: Relación de contenidos
+    :depth: 2
+
+¿Qué es Ansible?
 ------------------------------------------------------------------------
 
 **Ansible** es un motor de automatización, de código abierto, usado para
@@ -46,6 +53,35 @@ Características de Ansible
 
 -  **No** es la clase de herramienta que *automágicamente* toma
    decisiones o realiza acciones por ti.
+
+ Casos de uso de Ansible
+------------------------------------------------------------------------
+
+- **Gestión de configuración**: Mantenemos la coherencia en todos
+  nuestros servidores. Si tenemos 100 servidores web, nos aseguramos de
+  que todos tengan la misma configuración de Nginx, la misma versión de
+  Python, los mismos certificados SSL y las mismas políticas de
+  seguridad.
+
+- **Despliegue continuo (CI/CD)**: Integramos Ansible en nuestros
+  pipelines de Jenkins, GitLab CI o GitHub Actions para desplegar
+  aplicaciones de forma automatizada y consistente.
+
+- **Orquestación multi-tier**: Coordinamos despliegues complejos que
+  involucran bases de datos, balanceadores de carga, servidores de
+  aplicación y más, en el orden correcto.
+
+- **Gestión de la nube**: Aprovisionamos y gestionamos recursos en AWS,
+  Azure, Google Cloud, OpenStack y otras plataformas cloud.
+
+- **Cumplimiento y auditoría**: Garantizamos que nuestra infraestructura
+  cumple con estándares de seguridad (PCI-DSS, HIPAA, SOC2) aplicando
+  configuraciones de forma automática y auditable.
+
+- **Recuperación ante desastres**: Automatizamos la reconstrucción
+  completa de nuestra infraestructura en minutos, convirtiendo un
+  desastre en un inconveniente menor.
+
 
 Instalar Ansible
 ------------------------------------------------------------------------
@@ -200,6 +236,8 @@ los siguientes sitios:
 
 Se recomienda crear una vrsión local para cada proyecto.
 
+.. index:: single: Playbook; Ansible
+
 Qué son los *playbooks* de Ansible
 ------------------------------------------------------------------------
 
@@ -250,6 +288,11 @@ El sistema para desarrollar un *playbook* seria más o menos como sigue:
 -  Ejecutarlo de nuevo, ahora otra vez en modo de prueba. Deberíamos
    obtener el texto en verde indicando que no hay necesidad de aplicar
    los cambios.
+
+Fuentes:
+
+- https://pabpereza.dev/docs/cursos/ansible/introduccion_a_ansible_curso_completo
+
 
 .. _Chef: https://www.chef.io/
 .. _El juego de Ender: https://es.wikipedia.org/wiki/El_juego_de_Ender

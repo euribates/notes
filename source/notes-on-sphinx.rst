@@ -627,6 +627,45 @@ directiva. Esto es muy útil para tablas de contenidos de subsecciones.
 Puede usar la opción ``:depth:`` para definir cuantos niveles de
 profundidad se van a alcanzar para generar el contenido.
 
+Sustituciones de texto (`replace``) en Sphinx
+------------------------------------------------------------------------
+
+Las sustituciones son una forma útil de definir un valor que se necesita
+en muchos lugares. Las definiciones de sustitución se indican mediante:
+
+- Un inicio de marcado explícito ``..`` 
+
+- Seguido de una barra vertical, ``|``, el texto de sustitución (que es
+  el que se sustituye), seguido de otra barra vertical, un espacio en
+  blanco, el literal ``replace::`` y el texto final.
+
+Ejemplo:
+
+.. code:: rest
+
+    .. |RST| replace:: reStructuredText
+
+Los valores de configuración `rst_prolog` y `rst_epilog` de Sphinx en el
+archivo `conf.py` contienen una lista de sustituciones globales que
+pueden utilizarse desde cualquier archivo. A continuación, se presenta
+una lista incompleta, con los valores de este documento:
+
+- ``|project|`` : Da como resultado "|project|"
+- ``|author|`` : Da como resultado "|author|"
+- ``|publisher|`` : Da como resultado "|publisher|"
+- ``|copyright|`` : Da como resultado "|copyright|"
+- ``|LICENSE|`` : Da como resultado "|LICENSE|"
+- ``|CREDITS|`` : Da como resultado "|CREDITS|"
+
+Se pueden definir estos reemplazos o macros a nivel general en el
+fichero ``conf.py``, en la variable ``rst_prolog``:
+
+.. code:: python
+
+    rst_prolog = """
+    .. |AAPP| replace:: Administraciones Públicas
+    .. |CIT| replace:: Cabildo Insular de Tenerife
+    """
 
 .. rubric:: Enlaces
 

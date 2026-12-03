@@ -1,15 +1,19 @@
 Airflow
 ========================================================================
 
+.. tgas:: apache, backend, bigdata, datascience, devops, framework
+
 .. contents:: Relación de contenidos
     :depth: 3
 
-Sobre Airflow
+.. index:: pair: Apache; Airflow
+
+Sobre Apache Airflow
 ------------------------------------------------------------------------
 
-:index:`Apache Airflow` es una plataforma de gestión de flujo de trabajo
-de código abierto escrita en Python, donde los flujos de trabajo se crean
-a través de *scripts* de Python.
+**Apache Airflow** es una plataforma de gestión de flujo de trabajo de
+código abierto escrita en Python, donde los flujos de trabajo se crean a
+través de *scripts* de Python.
 
 Apache Airflow es una plataforma para la creación, programación y
 monitoreo central de flujos de trabajo por lotes de datos. Esta

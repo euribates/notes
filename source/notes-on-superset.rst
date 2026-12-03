@@ -1,14 +1,21 @@
 Superset
 ========================================================================
 
-.. tags:: opendata, foss, dataviz, statistics, maths
+.. tags:: opendata, foss, dataviz, statistics, maths, apache
 
-:index:`Superset`` es una plataforma de exploración y visualización de
-datos. Es software libre con licencia Apache 2.0 y es mantenido por la
-fundacioón Apache.
+.. index:: pair: Apache; Superset
 
 .. contents:: Relación de contenidos
     :depth: 2
+
+
+¿Qué es Apache Superset?
+------------------------------------------------------------------------
+
+**Superset** es una plataforma de exploración y visualización de
+datos. Es software libre con licencia Apache 2.0 y es mantenido por la
+fundación Apache.
+
 
 Ventajas de Superset
 ------------------------------------------------------------------------
@@ -61,12 +68,17 @@ nos devuelve el ``username`` del usuario conectado, o
 ``current_user_roles()``, que devuelve una lista Python con los roles
 que tiene habilitados.
 
-.. code:: jinja2
+.. code:: jinja
 
-    {% if 'Finance' in current_user_roles() %}revenue{% else %}NULL{% endif %} AS finance_revenue
+    {% if 'Finance' in current_user_roles() %}
+        revenue
+    {% else %}
+        NULL
+    {% endif %}
+    AS finance_revenue
 
 Se pueden definir parámetros personalizados en SQL Lab mediante el menú
-de parámetros, especificandolo en JSON:
+de parámetros, especificándolo en JSON:
 
 
 .. code:: json
@@ -76,9 +88,9 @@ de parámetros, especificandolo en JSON:
      "start_date": "2024-01-01"
    }
 
-Que despues pueden ser referencias en la consulta:
+Que después pueden ser referencias en la consulta:
 
-.. code:: sql
+.. code:: jinja
 
    SELECT *
      FROM {{ my_table }}
@@ -87,7 +99,7 @@ Que despues pueden ser referencias en la consulta:
 
 Podemos usar los bloques lógicos de Jinja:
 
-.. code:: sql
+.. code:: jinja
 
    SELECT *
      FROM orders

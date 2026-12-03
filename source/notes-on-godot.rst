@@ -526,14 +526,15 @@ método especial ``_draw()``, ``_notificacion()`` (con el valor
   <https://docs.godotengine.org/en/stable/classes/class_canvasitem.html#class-canvasitem-method-draw-circle>`_
 
 .. _CollisionObject2D:
-.. index:: single:CollisionObject2D; Godot
+
+.. index:: single:Godot; CollisionObject2D
+
 El nodo ``CollisionObject2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `CanvasItem`_ ← `Node2d`_ ← `CollisionObject2d`_
 
-
-El nodo ``CollisionObject2D`` es una clase abstracta para todos los
+El nodo **CollisionObject2D** es una clase abstracta para todos los
 objetos afectados por la física 2D. Un objeto de este tipo puede
 almacenar una serie de objetos de tipo `Shape2D`_, que sirven para
 detectar colisiones. Cada forma debe tener asignado un propietario, (que
@@ -626,15 +627,19 @@ detectar, no para representar un objeto físico.
 
 
 .. _PhysicsBody2D:
-.. index:: single: PhysicsBody2D; Godot
+
+.. index:: single: Godot; PhysicsBody2D
+
 El nodo ``PhysicsBody2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `CanvasItem`_ ← `Node2D`_ ←
 `CollisionObject2D`_ <- `PhysicsNode2D`_
 
-La clase ``PhysicsBody2D`` es una clase abstracta de la que derivan todos
-los objetos que se ven afectados por el motor de físicas. Todos los objetos que responden a fuerzas físicas, como `CharacterBody2D`_, `RigidBody2D`_ o `StaticBody2D`_ derivan de esta clase.
+La clase **PhysicsBody2D** es una clase abstracta de la que derivan
+todos los objetos que se ven afectados por el motor de físicas. Todos
+los objetos que responden a fuerzas físicas, como `CharacterBody2D`_,
+`RigidBody2D`_ o `StaticBody2D`_ derivan de esta clase.
 
 Métodos:
 

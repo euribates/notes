@@ -1614,6 +1614,7 @@ Explicado:
 - ``"ay`` pega (*yank*) el texto seleccionado en el registro ``a``
 
 .. _How to replace a character by a newline in Vim: https://stackoverflow.com/questions/71323/how-to-replace-a-character-by-a-newline-in-vim
+
 Cómo reemplazar un carácter por un salto de línea en Vim
 --------------------------------------------------------
 

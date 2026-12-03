@@ -12,6 +12,7 @@ T
    notes-on-telemetry
    notes-on-tmux
    notes-on-togaf
+   notes-on-tomcat
    notes-on-totp
    notes-on-typer
    notes-on-typesense

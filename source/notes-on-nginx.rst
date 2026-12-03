@@ -187,8 +187,83 @@ el siguiente ejemplo:
     }
     
 Cómo tener varios certificados por servidor con Let's encrypt
-----------------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 Se puede hacer sin ningún problema gracias a `SNI`_.
 
 .. _SNI: https://en.m.wikipedia.org/wiki/Server_Name_Indication 
+
+
+Cuál es la diferencia entre ``root`` y ``alias`` en Nginx
+------------------------------------------------------------------------
+
+Existe una diferencia importante entre las directivas ``root`` y
+``alias``, y es en la forma en que se procesa la ruta especificada en
+cada una de ellas.
+
+- En el caso de ``root``: la parte correspondiente a ``location`` se
+  **añade** a la ruta definida en ``root``:
+
+    ruta final = `root` + `location`
+
+- En el caso de usar ``alias``: la parte correspondiente a ``location``
+  es **reemplazada** por la ruta definida en ``alias``
+
+    ruta final = `alias`
+
+Por ejemplo, supongamos que tenemos la siguiente configuración:
+
+.. code::
+
+    location /static/ {
+        root /var/www/app/static/; 
+        autoindex off;
+        }
+
+En este caso, la ruta final que determinará Nginx será:
+
+.. code::
+
+    /var/www/app/static/static
+
+Esto devolverá un error 404 (A no ser que exista un directorio `static/`
+dentro de `static/`, pero suponemos que no es esto lo que queremos).
+Esto ocurre porque la parte `location` se añade a la ruta especificada
+en `root`. Por lo tanto, al usar `root`, la forma correcta sería:
+
+.. code::
+    location /static/ {
+        root /var/www/app/; 
+        autoindex off;
+        }
+
+Por otro lado, con `alias`, la parte `location` se descarta. Así pues,
+para la configuración:
+
+.. code::
+
+    location /static/ {
+        alias /var/www/app/static/; 
+        autoindex off; 
+        }
+
+Atención a esta barra diagonal final.
+
+la ruta final se formará correctamente como:
+
+.. code::
+
+    /var/www/app/static
+
+Por tanto, `alias` simplemente permite definir una nueva ruta que
+representa una ruta «real» existente. La parte `location` constituye esa
+nueva ruta, por lo que es reemplazada por la ruta real. Funciona
+como un enlace simbólico en Unix/Linux.
+
+`root`, en cambio, no es una ruta nueva; contiene información que debe
+combinarse con otros datos para obtener la ruta final. Por consiguiente,
+la parte `location` se utiliza, en lugar de descartarse.
+
+Fuente:
+
+- https://stackoverflow.com/questions/10631933/

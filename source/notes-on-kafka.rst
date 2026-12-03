@@ -1,11 +1,20 @@
 Kafka
 ========================================================================
 
+.. tags:: protocol,network
 
-Introdución a Kafka
+.. contents:: Relación de contenidos
+    :depth: 2
+
+.. index:: pair: Kafka; Apache
+
+Introdución a Apache Kafka
 ------------------------------------------------------------------------
 
-**Apache Kafka** is a distributed streaming platform that:
+.. todo:: Falta traducir al español, e incluir los contenidos que
+   pudieran faltar de los apuntes del Cabildo.
+
+**Apache Kafka** es una plataforma distribuidad de *streaming* que:
 
 -  Publishes and subscribes to streams of records, similar to a message
    queue or enterprise messaging system.

@@ -1,7 +1,7 @@
 Docker
 ========================================================================
 
-.. tags:: python, docker, devops
+.. tags:: python, docker, devops, go
 
 .. contents:: Relación de contenidos
     :depth: 3
