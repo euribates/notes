@@ -351,12 +351,13 @@ disponibles en GDScript:
     Button <- CheckButton
 
 
+.. index:: pair: Object; Godot
+
 .. _Object
-.. index:: single:Object; Godot
 El objeto ``Object``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-La clase ``Object`` es la base de la jerarquía de objetos de GDScript, y
+La clase **Object** es la base de la jerarquía de objetos de GDScript, y
 en en esencia una top de dato `Variante`_. Gracias a las variantes, las
 variables son capaces de cambiar el tipo de valor que contienen
 libremente.
@@ -413,8 +414,9 @@ Una variante:
 - Puede ser usado por diccionarios, *arrays*, *parsers*, etc.
 
 
+.. index:: pair: Node; Godot
+
 .. _Node:
-.. index:: single:Node; Goodt
 El nodo ``Node``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -432,8 +434,9 @@ al instanciar escenas dentro de otras), se puede asignar un
 quién instanció qué nodo, lo cual es útil principalmente al escribir
 editores y herramientas.
 
+.. index:: pair: Node2D; Godot
+
 .. _Node2D:
-.. index:: single:Node2D; Godot
 El nodo ``Node2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -469,8 +472,9 @@ Métodos de ``Node2D``:
   :math:`x` del nodo se oriente hacia el punto indicado, que debe estar
   expresado en el espacio global de coordenadas.
 
+.. index:: pair: Node3D; Godot
+
 .. _Node3D:
-.. index:: single: Node3D;Godot
 El nodo ``Node3D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -492,12 +496,12 @@ espacio local.
 
 Los nodos 3D almacenan su rotación en una matriz llamada ``basis``.
 
-.. Note:: A menos que se especifique lo contrario, todos
-    los métodos que necesiten ángulos deben recibirlos
-   en radianes.
+.. Note:: A menos que se especifique lo contrario, todos los métodos que
+   necesiten ángulos deben recibirlos en radianes.
+
+.. index:: pair: CanvasItem; Godot
 
 .. _CanvasItem:
-.. index:: single:CanvasItem; Godot
 El nodo ``CanvasItem``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -525,10 +529,10 @@ método especial ``_draw()``, ``_notificacion()`` (con el valor
 - `draw_circle()
   <https://docs.godotengine.org/en/stable/classes/class_canvasitem.html#class-canvasitem-method-draw-circle>`_
 
+
+.. index:: pair: CollisionObject2D; Godot
+
 .. _CollisionObject2D:
-
-.. index:: single:Godot; CollisionObject2D
-
 El nodo ``CollisionObject2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -567,9 +571,9 @@ Los métodos más relevantes son:
 
 
 
+.. index:: pair: CanvasLayer; Godot
 
 .. _CanvasLayer:
-.. index:: single:CanvasLayer; Godot
 El nodo ``CanvasLayer``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -610,15 +614,16 @@ puntos, el contador de vida y el botón de pausa se pueden crear en la
 capa :math:`10`.
 
 
+.. index:: pair: Area2D; Godot
+
 .. _Area2D:
-.. index:: single:Area2D; Godot
 El nodo ``Area2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `CanvasItem`_ ← `Node2D`_ ←
 `CollisionObject2D`_ ← `Area2D`_
 
-El objetivo de ``Area3D`` es principalmente reaccionar a colisiones.
+El objetivo de **Area3D** es principalmente reaccionar a colisiones.
 Para ellos requiere de un ``CollisionShape`` que define la superficie o
 área de colisión. Mientras que ``CollisionShape`` simplemente define un
 área de colisión estática, ``Area2D`` está buscando activamente
@@ -626,10 +631,9 @@ colisiones que se produzcan en esa área. Se usa principalmente para
 detectar, no para representar un objeto físico.
 
 
+.. index:: pair: PhysicsBody2D; Godot
+
 .. _PhysicsBody2D:
-
-.. index:: single: Godot; PhysicsBody2D
-
 El nodo ``PhysicsBody2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -683,8 +687,9 @@ Métodos:
   excepciones a las colisiones.
 
 
+.. index:: pair: RigidBody2D; Godot
+
 .. _RigidBody2D:
-.. index:: single: RigidBody2D; Godot
 El nodo ``RigidBody2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -716,9 +721,9 @@ que cualquier fuerza aplicada provoca un movimiento continuo.
 Podemos usar el método ``apply_force`` para aplicar una fuerza sobre el
 cuerpo.
 
+.. index:: pair: CollisionShape2D; Godot
 
 .. _CollisionShape2D:
-.. index:: single:CollisionShape2D;Godot
 El nodo ``CollisionShape2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -733,14 +738,15 @@ incluye formas geométricas como rectángulos, círculos y polígonos, entre
 otras.
 
 
+.. index:: pair: PhysicsBody2D; Godot
+
 .. _PhysicsBody2D:
-.. index:: single: _PhysicsBody2D;Godot
 El nodo ``PhysicsBody2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `CanvasItem`_ ← `Node2d`_ ← `CollisionObject3d`_ ← `PhysicsBody2D`_
 
-La clase ``PhysicsBody2D`` es una clase abstracta, para re[presentar, en
+La clase **PhysicsBody2D** es una clase abstracta, para representar, en
 juegos 2D, objetos que pueden ser afectados por el motor de físicas.
 Todos los objetos *físicos* 2D derivan de esta clase.
 
@@ -767,8 +773,9 @@ Algunos de sus métodos más importantes son:
   Con ``safe_margin`` podemos definir el margen utilizado para
   la recuperación de colisiones.
 
+.. index:: pair: CharacterBody3D; Godot
+
 .. _CharacterBody3D:
-.. index:: single:CharacterBody3D;Godot
 El nodo ``CharacterBody3D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -780,9 +787,9 @@ gravedad tiene que ser aplicada específicamente.
 En vez de aplicar fuerzas, lo que hacemos es modificar la propiedad
 ``velocity`` y llamar al método ``move_and_slide()`` para que se mueva.
 
+.. index:: pair:AnimationPlayer;Godot
 
 .. _AnimationPlayer:
-.. index:: single:AnimationPlayer;Godot
 El nodo ``AnimationPlayer``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -837,15 +844,16 @@ más cómodo usar la pista de animaciones, que es un entorno interactivo,
 que definir la animación en código.
 
 
+.. index:: pair: CharacterBody2D; Godot
+
 .. _CharacterBody2D:
-.. index:: single:CharacterBody2D;Godot
 El nodo ``CharacterBody2D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `CanvasItem`_ ← `Node2D`_ ←
 `CollisionObject2D`_ ← `PhysicsBody2D`_ ← `CharacterBody2D`_
 
-El nodo ``CharacterBody2D`` es un objeto especializado en representar
+El nodo **CharacterBody2D** es un objeto especializado en representar
 personajes 2D controlados por un *script*. Sus movimientos, por tanto,
 no se ven afectados por la física, pero ellos si que pueden afectar
 físicamente a otros cuerpos físicos que se encuentren por el camino.
@@ -861,15 +869,17 @@ detección de colisiones, como por ejemplo, plataformas móviles en un juego
 de plataformas, es más sencillo de usar y configurar el nodo
 `AnimatableBody2D`_.
 
+.. index:: pair: RayCasy3D; Godot
+
 .. _RayCast3D:
-.. index:: single:RayCasy3D;Godot
+El nodo ``RayCast3D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `Node3D` ← `RayCast3D`_
 
-Un objeto `RayCast3D`` representa una línea que se define entre dos
-puntos, desde la posición propia del objeto hasta el ``Vector3D`` indicador
-en el atributo ``target_potition``. El rayo se puede usar para
+Un objeto **RayCast3D** representa una línea que se define entre dos
+puntos, desde la posición propia del objeto hasta el ``Vector3D``
+indicador en el atributo ``target_potition``. El rayo se puede usar para
 detectar el primer objeto con el que colisione. Nos indicará no solo el
 objeto, sino la posición exacta donde se ha producido la colisión.
 
@@ -896,7 +906,7 @@ estructura:
     }
 
 Se pueden seleccionar varios objetos para que no sean detectables por
-`RatCast3D```, incluyéndolos en una lista de excepciones.
+``RayCast3D```, incluyéndolos en una lista de excepciones.
 
 Un truco habitual es usar un ``RayCast3D`` situado en el origen de la
 cámara, proyectado a través de la pantalla virtual mediante las
@@ -913,14 +923,15 @@ coordenadas del ratón, y usarlo para detectar objetos en el entorno 3D.
 Tutorial: https://docs.godotengine.org/en/4.x/tutorials/physics/ray-casting.html
 
 
+.. index:: pair: GridMap; Godot
+
 .. _GridMap:
-.. index:: single:GridMap;Godot
 El nodo ``GridMap``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `Node3D`_ ← `GridMap`_
 
-El nodo ``GridMap`` nos permite posicionar objetos de tipo *Mesh3d*
+El nodo **GridMap** nos permite posicionar objetos de tipo *Mesh3d*
 disponiéndolos como si fuera una parrilla. Es el equivalente en 3D del
 ``TileMap``. Es muy útil para bloquear un nivel con formas pre
 existentes.
@@ -935,27 +946,29 @@ se definan en la escena también se conservan en la librería.
 
 Al exportar, debemos usar la extensión ``.tres`` (*text resource*).
 
+.. index:: pair: Path3D; Godot
+
 .. _Path3D:
-.. index:: single:Path3D;Godot
 El nodo ``Path3D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `Node3D` ← `Path3D`_
 
-Un objeto de tipo **``Path3D``** almacena una `curva de Bézier`_ en tres
+Un objeto de tipo **Path3D** almacena una `curva de Bézier`_ en tres
 dimensiones. Tiene muchos usos: definir rutas que seguir, sitios de
 generación de elementos, combinarse con un ``CSG Shape`` para construir
 una carretera, etc.
 
 
+.. index:: pair: PathFollow3D; Godot
+
 .. _PathFollow3D:
-.. index:: single:PathFollow3D;Godot
 El nodo ``PathFollow3D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `Node3D` ← `PathFollow3D`_
 
-Muy vinculado con el nodo anterior, ``Path3d``, el nodo ``PathFollow3D``
+Muy vinculado con el nodo anterior, ``Path3d``, el nodo **PathFollow3D**
 nos permite **mover cosas a lo largo de una curva** descrita por un
 ``Path3D``. Los nodos ``PathFollow3D`` deben ser obligatoriamente
 **hijos** de un nodo ``Path3D``. Este nodo calcula, a partir de su nodo
@@ -970,18 +983,19 @@ el uno el final.
 Si hacemos que un nodo sea hijo de un ``PathFollow3D``, este nodo se
 moverá siguiendo la curva.
 
+.. index:: pair: Label3D; Godot
+
 .. _Label3D:
-.. index:: single:Label3D;Godot
-El nodo ``Label3D``
+El control ``Label3D``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `Node3D`_ ← `VisualInstance3D`_ ← `GeometryInstance3D`_ ← `Label3D` 
 
 
-El nodo ``Label3D`` nos permite representar texto en un entorno 3D.
-La propiedad ``billboard`` nos permite definir como se orientará el
+El nodo **Label3D** nos permite representar texto en un entorno 3D.
+Su propiedad ``billboard`` nos permite definir como se orientará el
 texto, de forma que el jugador siempre pueda leerlo. Si está
-desabilitado ``DISABLED`` la etiqueta no se reorientara, se queda en la
+desabilitado, ``DISABLED``, la etiqueta no se reorientara, se queda en la
 orientación inicial. Si tiene el valor ``ENABLED``, la etiqueta se
 orientará automáticamente para que sea visible desde la cámara por
 defecto. Otra opción especial es ``BILLBOARD_FIXED_Y``, que reorienta la
@@ -991,34 +1005,37 @@ etiqueta hacia la cámara, pero solo modificando los valores :math:`X` e
 Para facilitar la lectura, se puede especificar, aparte del tamaño del
 texto, el grosor de un reborde.
 
+.. index:: pair: CheckButton; Godot
+
 .. _CheckButton:
-.. index:: single:CheckButton;Godot
-El nodo ``CheckButton``
+El control ``CheckButton``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `CanvasItem`_ ← `Control` ← `BaseButton`
 ← `Button`_ <- `CheckButton`_
 
-**``CheckButton``** es un botón que representa una selección binaria que se
-muestra como una casilla de verificación. Funciona de forma similar a la
-de una casilla de verificación, pero la apariencia es diferente. Para
-seguir los patrones de `UX`_ establecidos, se recomienda usar el Botón de
-selección cuando su activación **tenga un efecto inmediato**. Por
-ejemplo, se puede usar para mostrar u ocultar la configuración avanzada
-al presionarlo, sin solicitar confirmación al usuario.
+El control **CheckButton** es un botón que representa una selección
+binaria que se muestra como una casilla de verificación. Funciona de forma
+similar a la de una casilla de verificación, pero la apariencia es
+diferente. Para seguir los patrones de `UX`_ establecidos, se recomienda
+usar el Botón de selección cuando su activación **tenga un efecto
+inmediato**. Por ejemplo, se puede usar para mostrar u ocultar la
+configuración avanzada al presionarlo, sin solicitar confirmación al
+usuario.
 
 Al heredar de ``BaseButton``, tiene todas las propiedades y métodos comunes
 asociados a este nodo.
 
+.. index:: pair: CenterContainer; Godot
+
 .. _CenterContainer
-.. index:: single:CenterContainer;Godot
-El nodo ``ContainerContainer``
+El contenedor ``CenterContainer``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `Node`_ ← `ConvasItem`_ ← `Control`_ ← `Container` ← `CenterContainer`_
    
-Un contenedor que encoge todos los controles que contiene al máximo que
-pueda, y los alinea en el centro.
+Un contenedor **CenterContainer** encoge todos los controles que contiene
+al máximo que pueda, y los alinea en el centro.
 
 .. figure:: godot/center-container.png
    :width: 640
@@ -1026,17 +1043,19 @@ pueda, y los alinea en el centro.
 
    Ejemplo de ``CenterContainer``.` 
 
+.. index:: pair: PanelContainer; Godot
+
 .. _PanelContainer
-.. index:: single:PanelContainer;Godot
-El nodo ``PanelContainer``
+El contenedor ``PanelContainer``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Este contenedor añade un fondo que se puede parametrizar.
+El contenedor **PanelContainer** añade un fondo que se puede parametrizar.
 
+
+.. index:: pair: VBoxContainer; Godot
 
 .. _VBoxContainer
-.. index:: single:VBoxContainer;Godot
-VBoxContainer
+El contenedor VBoxContainer
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Presenta los controles hijos apilándolos de forma vertical
@@ -1054,15 +1073,15 @@ dispone horizontalmente y proporciona un control divisor para ajustar la
 proporción de la división. El divisor se puede arrastrar para cambiar la
 relación de tamaño entre los controles secundarios.
 
+.. index:: pair: Curve; Godot
+
 .. _Curve:
-.. index:: single:Curve; Godot
 El objeto ``Curve``
-------------------------------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Herencia: `Object`_ ← `RefCounted`_ ← `Curve`_ 
 
-Una curva, es decir, un objeto de la clase `Curve`_ es un recurso (Es
-decir, que se puede almacenar y recuperar desde un fichero), y que se
+Una curva, es decir, un objeto de la clase **Curve**, es un recurso (Es que se puede almacenar y recuperar desde un fichero), y que se
 puede exportar (Ver `export`_).
 
 Almacena una curva descrita entre dos ejes, :math:`X` e :math:`Y`. Su
@@ -1408,7 +1427,8 @@ Métodos:
    referencias.
 
 
-.. index:: single:Tweens;Godot
+.. index:: pair: Tweens; Godot
+
 .. _tweens:
 Cómo hacer animaciones sencillas con *tweens*
 ------------------------------------------------------------------------
@@ -1494,7 +1514,7 @@ usando ``bind`` en la función:
     tween.tween_callback(print.bind(self.transform))
 
 
-.. index:: single:signals;Godot
+.. index:: pair: signals; Godot
 Cómo usar las señales (*signals*) en Godot
 ------------------------------------------------------------------------
 
@@ -1636,8 +1656,9 @@ adicionales a la llamada a ``emit``:
         health_changed.emit(old_health, health)
 
 
+.. index:: pair: Godot;export
+
 .. _export:
-.. index:: single:export;Godot
 Qué son las anotaciones (*annotations*) y como se usan
 ------------------------------------------------------------------------
 
@@ -1653,12 +1674,12 @@ ellas empiezan con el símbolo ``@``).
 
 Por ejemplo:
 
-.. code:: gd
+.. code:: gdscript
 
     ## Force to be appliend to the rocket
     @export var thrust: float = 1000.0
 
-.. node::
+.. note::
 
    Si ponemos un comentario en la línea justa anterior a la declaración,
    usando dos veces el carácter `#`, el texto del comentario servirá
