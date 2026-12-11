@@ -1318,7 +1318,7 @@ Fuentes:
 - Reddit: `Vim help and keyworddprg <https://www.reddit.com/r/vimdailytips/comments/iruu9s/vim_help_and_keywordprg/>`_
 
 
-Como salvar un fichero protegido si no lo hemos editado como root
+Como guardar un fichero protegido, si no lo hemos editado como *root*
 ------------------------------------------------------------------------
 
 Hay que hacer:
@@ -1616,7 +1616,7 @@ Explicado:
 .. _How to replace a character by a newline in Vim: https://stackoverflow.com/questions/71323/how-to-replace-a-character-by-a-newline-in-vim
 
 Cómo reemplazar un carácter por un salto de línea en Vim
---------------------------------------------------------
+------------------------------------------------------------------------
 
 Hay que usar ``\r`` como reemplazo, **no** ``\n``.
 
@@ -1631,6 +1631,7 @@ Fuentes:
 
 - Stack Overflow: `How to replace a character by a newline in Vim`_
 
+
 Cómo mostrar una barra vertical en una posición determinada
 ------------------------------------------------------------------------
 
@@ -1640,7 +1641,8 @@ caracteres:
 .. code::
 
     set colorcolumn=72
-    
+
+
 Sobre la historia de Vim
 ------------------------------------------------------------------------
 

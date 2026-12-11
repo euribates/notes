@@ -956,3 +956,53 @@ Si quisiéramos comprobarlo desde un *script* de *shell*:
    la mayoría de los casos,pero conviene comprobarlo.
 
 Fuente: https://www.geeksforgeeks.org/python/determining-if-python-is-running-in-a-virtualenv/
+
+Cómo saber más cosas sobre el funcionamiento interno de Python
+------------------------------------------------------------------------
+
+- `Your Guide to the CPython Source Code`_ - By Anthony Shaw, in Real
+  Python.
+
+- `Yet Another Guide tour of CPython`_ - (But this one is by the BDFL. :-)
+
+
+- PEG - `Parsing expression grammar`_ - Una gramática de expresiones de
+  análisis es un tipo de gramática formal analítica; es decir, describe
+  un lenguaje formal mediante un conjunto de reglas para reconocer
+  cadenas pertenecientes a dicho lenguaje.
+
+- `CPython's internals`_ - Una selección de referencias sobre la
+  arquitectura de CPython, orientadas a que comprendas el funcionamiento
+  interno de CPython y su evolución
+
+- `CPython internals: A ten-hour codewalk through the Python Interpreter
+  Code`_ - Tutorial para empezar a comprender las interioridades de
+  Python, en forma de 10 horas de vídeo.
+
+
+- `Internals of CPython`_ - This document is based on the work of
+  Prashanth Raghu*, who wrote Internals of CPython 3.6. You can find it
+  at this Google document and Python Core-Mentorship 2017-Jan. Also
+  reference from Guido "Yet another guided tour of CPython", and
+  cpython-devguide chapter compiler.
+
+- `Green Tree Snakes`_ - La documentación perdida de los AST de Python.
+
+- `The fundamental types of Python - a diagram`_ - Los tipos fundamentales
+  de Python, en diagramas.
+
+- `Coding Patterns for Python Extensions`_ - Este proyecto explora
+  patrones fiables para codificar extensiones de Python en ``C``. Cubre los
+  conceptos básicos de cuenta de referencias, excepciones y la creación
+  de funciones que sea seguras y eficientes.
+
+
+.. _Coding Patterns for Python Extensions: https://pythonextensionpatterns.readthedocs.io/en/latest/
+.. _CPython internals\: A ten-hour codewalk through the Python Interpreter Code: https://www.youtube.com/playlist?list=PLzV58Zm8FuBL6OAv1Yu6AwXZrnsFbbR0S
+.. _Cpython's internals: https://devguide.python.org/internals/index.html
+.. _Green Tree Snakes: https://greentreesnakes.readthedocs.io/en/latest/ 
+.. _Internals of CPython: https://hackmd.io/@klouielu/ByMHBMjFe
+.. _Parsing expression pattern: https://en.wikipedia.org/wiki/Parsing_expression_grammar
+.. _The fundamental types of Python - a diagram: https://eli.thegreenplace.net/2012/04/03/the-fundamental-types-of-python-a-diagram
+.. _Yet Another Guide tour of CPython: https://www.dropbox.com/scl/fi/2br6ha5bul6im9cce4p1v/Yet-another-guided-tour-of-CPython.paper?rlkey=1jsbv4s76skx4y450eltipd9o&dl=0
+.. _Your Guide to the CPython Source Code: https://realpython.com/cpython-source-code-guide/#compiling-cpython-linux
