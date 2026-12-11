@@ -78,6 +78,13 @@ Glosario de términos
         1980, en respuesta a la demanda del IEEE, que buscaba un nombre
         fácil de recordar.
 
+    GPG
+
+        *GNU Privacy Guard* (GnuPG o GPG) es una herramienta de cifrado y
+        firmas digitales desarrollado por Werner Koch, que viene a ser un
+        reemplazo del PGP (Pretty Good Privacy) pero con la principal
+        diferencia que es software libre licenciado bajo la GPL.
+
     Metadatos
 
         Los metadatos (del griego *μετα*, meta, "después de, más allá de" y 

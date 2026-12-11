@@ -1,7 +1,7 @@
 Vim
 ========================================================================
 
-.. tags:: unix,linux,vim,development
+.. tags:: unix,linux,vim,development, editor
 
 .. contents:: Relación de contenidos
     :depth: 3
