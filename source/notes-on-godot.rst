@@ -983,6 +983,26 @@ el uno el final.
 Si hacemos que un nodo sea hijo de un ``PathFollow3D``, este nodo se
 moverá siguiendo la curva.
 
+.. index:: pair: SubviewPort; Godot
+.. _SubViewPort:
+
+El control ``SubViewport``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Herencia: `Object`_ ← `Node`_ ← `SubViewport`
+
+Cuando el juego se inicia, Godot crea automáticamente un objeto de tipo
+``ViewPort`` dentro de la ventana principal, mostrasndo el contenido de
+la camara activa.
+
+Un objeto **SubViewport** permite crear una nueva vista 2D o 3D del
+mundo del juego. Para poder verla necesitamos crear un nodo de tipo
+``SubViewportContainer``, que nos sirve para indicar dentro de la vista
+principal, donde se coloca la vista secundaria. Gracias a estos nodos se
+pueden crear las pantallas divididas para varios jugadores, la vista
+zenital, etc.
+
+
 .. index:: pair: Label3D; Godot
 
 .. _Label3D:
