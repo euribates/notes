@@ -1034,3 +1034,16 @@ Es una extensión a PostgreSQL que permite el uso y consulta de grafos,
 junto con los sistemas de consulta relacionales ya incluidos en *Postgres*.
 
 - `Apache AGE Homepage <https://age.apache.org/>`_
+
+
+Cómo hacer que PostgreSQL escuche en otro puerto diferente
+------------------------------------------------------------------------
+    
+Por defecto, PostgreSQL acepta conexiones entrantes en el puerto
+:math:`5432`.  Esto se define en el fichero de configuración
+``postgresql.conf``, que controla este y otros valores de configuración
+del servidor. Este fichero está ubicado normalmente en
+``/etc/postgresql/16/main`` o ``/etc/postgresql/12/main``.
+
+Para que se acepte el cambio, si el servisor está ejecutanose, hay que
+bajar y subir el servicio con ``systemctl restart postgresql``.

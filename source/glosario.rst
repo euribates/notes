@@ -26,6 +26,14 @@ Glosario de términos
         la red con el propósito de poder localizar y direccionar estos
         equipos mundialmente.
 
+    FIFO
+
+        Abreviatura de *First In, First Out*) es una estructuras de datos
+        que permite el acceso a los datos almacenados siguen el orden en
+        que se han almacenado los datos en la misma. Como dice el nombre,
+        se devuelve siempre primero el primer valor almacenado. Es la
+        estructura de datos de las colas o *queues*.
+
     FPS
 
         La **tasa de fotogramas** (en inglés *frame rate*), expresada como
@@ -84,6 +92,14 @@ Glosario de términos
         firmas digitales desarrollado por Werner Koch, que viene a ser un
         reemplazo del PGP (Pretty Good Privacy) pero con la principal
         diferencia que es software libre licenciado bajo la GPL.
+
+    LIFO
+        Abreviatura de *Last In, First Out*) es una estructuras de datos
+        que permite el acceso a los datos almacenados siguen el orden en
+        que se han almacenado los datos en la misma. Como dice el nombre,
+        se devuelve siempre el último valor almacenado. Es la
+        estructura de datos de un *stack* o pila.
+
 
     Metadatos
 

@@ -533,6 +533,115 @@ Canales
 entre procesos concurrentes en Go.
 
 
+Cómo implementar una pila o una cola en Go
+------------------------------------------------------------------------
+
+En go, no hay implementaciones directas de ninguna de loas dos
+estructuras, pero se pueden implementar facilmente con los *slices*.
+
+Implementación de un apila o *stack* en GoLang
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Un *stack* o pila es una estrucura de datos que sigue el principio
+:term:`FIFO` (*Last In, First Our*). Supongamos que queremos implementar
+las operaciones ``Push``, ``Pop``, ``Peek`` e ``IsEmpty``. Una posible
+implementación:
+
+.. code: golang
+
+    package main
+
+    import "fmt"
+    import "errors"
+
+    // Stack struct using slice
+    type Stack struct {
+        elements []int
+    }
+
+    // Push adds an element to the stack
+    func (s *Stack) Push(value int) {
+        s.elements = append(s.elements, value)
+    }
+
+    // Pop removes and returns the top element from the stack
+    func (s *Stack) Pop() (int, error) {
+        if len(s.elements) == 0 {
+            fmt.Println("Stack is empty!")
+            return nil, error.Error("stack is empty, unable to pop")
+            }
+        // Get the last element
+        topElement := s.elements[len(s.elements)-1]
+        // Remove the last element
+        s.elements = s.elements[:len(s.elements)-1]
+        return topElement, nil
+    }
+
+    // Peek returns the top element without removing it
+    func (s *Stack) Peek() (int, error) {
+        if len(s.elements) == 0 {
+            fmt.Println("Stack is empty!")
+            return nil, error.Error("stack is empty, unable to peek")
+        }
+        return s.elements[len(s.elements)-1], nil
+        }
+
+    // IsEmpty checks if the stack is empty
+    func (s *Stack) IsEmpty() bool {
+        return len(s.elements) == 0
+    }
+    
+Implementación de una cola o *queue* en GoLang
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Una cola o *queue* es una estructura de datos que sigue el principio
+:term:`FIFO` (*First In, First Our*). Supongamos que queremos implementar
+las operaciones ``Enqueue``, ``Dequeue``, ``Peek`` e ``IsEmpty``. Una posible
+implementación:
+
+.. code: golang
+
+    package main
+    
+    import "fmt"
+    import "errors"
+
+    type Queue struct { // Queue struct using slice
+        elements []int
+    }
+    
+    func (q *Queue) Enqueue(value int) { // Adds element to the queue
+        q.elements = append(q.elements, value)
+    }
+    
+    // Dequeue removes and returns the front element from the queue
+    func (q *Queue) Dequeue() (int, error) {
+        if len(q.elements) == 0 {
+            fmt.Println("Queue is empty!")
+            return 0, errors.New("queue is empty, unable to dequeue")
+            }
+        frontElement := q.elements[0] // Get the first element
+        q.elements = q.elements[1:] // Remove the first element
+        return frontElement, nil
+    }
+    
+    // Peek returns the front element without removing it
+    func (q *Queue) Peek() (int, error) {
+        if len(q.elements) == 0 {
+            fmt.Println("Queue is empty!")
+            return 0, errors.New("queue is empty, unable to peek")
+        }
+        return q.elements[0], nil
+    }
+    
+    // IsEmpty checks if the queue is empty
+    func (q *Queue) IsEmpty() bool {
+        return len(q.elements) == 0
+    }
+
+
+
+
 .. _Cobra: https://cobra.dev/
 .. _Viper: https://pkg.go.dev/github.com/spf13/viper
 .. _Robert Griesemer: https://en.wikipedia.org/wiki/Robert_Griesemer
