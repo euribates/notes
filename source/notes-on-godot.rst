@@ -1003,6 +1003,26 @@ pueden crear las pantallas divididas para varios jugadores, la vista
 zenital, etc.
 
 
+.. index:: pair: RemoteTransform3D; Godot
+.. _RemoteTransform3D:
+
+El control ``RemoteTransform3D``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Herencia: `Object`_ ← `Node`_ ← `Node3d` ← `RemoteTransform3D`
+
+El nodo **RemoteTransform3D** nos deja ponerlo como hijo de un objeto
+que queramos y forzar a que otro nodo, (definido en la propiedad
+``remote_path``) tenga las mismas transformaciones. Por
+ejemplo, podemos querer que la cámara en un SubViewport_  copie la
+posición, orientación y demás transformaciones de la cámara principal.
+
+Podemos optar también por copiar solo algunas de las propiedades, no
+todas: ``positiom``, ``rotation`` y/o ``scale``. Esto puede ser útil,
+por ejempl, para hacer un minimapa que muestre solo las posiciones, no
+la escala ni la rotación.
+
+
 .. index:: pair: Label3D; Godot
 
 .. _Label3D:
