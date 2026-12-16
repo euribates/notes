@@ -305,15 +305,15 @@ Cómo usar la vista activa para definir la vista de la cámara
 
 tldr: ++ctrl+alt+0++
 
-This feature allows you to position and orient the active camera to
-match your current viewport.
+Reposiciona y orienta la cámara para que la vista de esta coincida con la
+del *viewport*, de forma que lo que estas viendo en ese momento en la
+pantalla es lo que mostrará la cámara.
 
-Select a camera and then move around in the 3D View to a desired
-position and direction for your camera (so that you are seeing what you
-want the camera to see). Now press ++ctrl+alt+0++ and your selected
-camera positions itself to match the view, and switches to camera view.
+Desde el menú, se puede activar con:
 
-Source: `Blender Manuel: Camera
+    View → Align View → Align Active Camera to View
+
+Fuente: `Blender Manuel: Camera
 View <http://builder.openhmd.net/blender-hmd-viewport-temp/editors/3dview/navigate/camera_view.html>`__
 
 Cómo crear un fondo de estrellas usando ruido
